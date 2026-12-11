@@ -7,3 +7,5 @@
 .idea/
 __pycache__/
 *.pyc
+/avispa-skills-plugin.zip
+/avispa-skills-plugin/

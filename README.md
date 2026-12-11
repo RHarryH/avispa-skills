@@ -25,7 +25,22 @@ skills/
   opencode/tools/      helper scripts used by the opencode skill
 install.sh             installer for Linux, macOS, WSL, Git Bash
 install.ps1            installer for Windows PowerShell
+plugin-builder/        packages the skills into a Claude plugin zip (see below)
 ```
+
+## Plugin packaging
+
+`plugin-builder/build_plugin.py` turns a skills folder into a Claude plugin zip that can be
+uploaded in Claude Desktop (**Settings → Capabilities → Plugins → Upload plugin**). It
+validates each `SKILL.md` first, then verifies the finished archive. Details and options
+are in [plugin-builder/README.md](plugin-builder/README.md).
+
+```powershell
+py -3 plugin-builder\build_plugin.py --check
+py -3 plugin-builder\build_plugin.py --source skills --output avispa-skills-plugin.zip
+```
+
+Generated zips and unpacked copies at the project root are git-ignored.
 
 ## Installation
 
