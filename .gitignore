@@ -1,0 +1,9 @@
+.DS_Store
+*.swp
+*~
+/tmp/
+.context-oracle/
+.superpowers/
+.idea/
+__pycache__/
+*.pyc
